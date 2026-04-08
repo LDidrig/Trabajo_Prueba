@@ -1,0 +1,4 @@
+Patente;Modelo;Marca;Año;Color;LegajoDueño
+123;wqe;ewq;123;qwe;17017
+AF 811 GF;Chronos;Fiat;2023;Gris;12416
+ZZZ 676;sin ruedas;fitito;1990;oxidado;16662

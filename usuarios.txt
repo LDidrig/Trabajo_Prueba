@@ -1,0 +1,9 @@
+acceso1;1234;ACCESO
+cuentas1;abcd;CUENTAS
+gerente1;admin123;GERENTE
+acceso2;claveacceso;ACCESO
+cuentas2;clavecuentas;CUENTAS
+Santiago;santi123;ACCESO
+Franco;franco123;ACCESO
+Fede;fede123;ACCESO
+Leandro;River912;GERENTE

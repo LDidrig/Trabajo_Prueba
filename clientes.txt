@@ -1,0 +1,4 @@
+Legajo;Nombre;Apellido;Tipo;Descuento;Saldo
+17017;Sebastiannnn;Gonzalezzz;Estudiante;50.0%;33603.0
+12416;Bruno;Didrig;Docente;20.0%;1032.0
+16662;Hugoberto;Perez;No Docente;10.0%;2.0
